@@ -1,0 +1,28 @@
+﻿# Publicar somente os documentos de planejamento e pesquisa
+/*
+!/README.md
+!/.gitignore
+!/planning/
+/planning/*
+!/planning/*.md
+!/research/
+/research/*
+!/research/*.md
+
+# Estado local, segredos e artefatos
+.env
+.env.*
+!.env.example
+node_modules/
+.overclock*/
+**/.overclock*/
+**/state/
+**/backup/
+**/backups/
+**/logs/
+*.log
+*.tmp
+*.temp
+*.pem
+*.key
+*.cookie
